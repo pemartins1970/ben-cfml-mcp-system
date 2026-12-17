@@ -18,7 +18,7 @@
     "developer-tools"
   ],
   "author": "Paulo Marcelo Andrade Soares Martins <pemartins+bencfml@gmail.com>",
-  "license": "BUSL-1.1",
+  "license": "Apache-2.0",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
     "axios": "^1.6.0",

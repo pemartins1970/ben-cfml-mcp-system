@@ -331,8 +331,8 @@ Check the `mcp.json` path — it must be the **absolute path** to `dist/index.js
 For issues, questions, or feedback:
 
 - **GitHub Issues:** [github.com/pemartins1970/ben-cfml-mcp-system/issues](https://github.com/pemartins1970/ben-cfml-mcp-system/issues)
-- **Commercial licensing and partnerships:** pemartins+bencfml@gmail.com
+- **Partnership inquiries:** pemartins+bencfml@gmail.com
 
 ---
 
-*Copyright (c) 2026 Pê Martins (pemartins+bencfml@gmail.com - https://www.linkedin.com/in/pemartins/). Distributed under Business Source License 1.1.*
+*Copyright (c) 2026 Pê Martins (pemartins+bencfml@gmail.com - https://www.linkedin.com/in/pemartins/). Distributed under Apache License 2.0.*

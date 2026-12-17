@@ -31,23 +31,11 @@ Mas mais do que uma ferramenta, B.E.N. é uma declaração: **desenvolvedores CF
 
 ---
 
-## O que é gratuito e o que é comercial
+## Licença
 
 Acreditamos que ferramentas que servem a comunidade devem ser acessíveis à comunidade.
 
-**É gratuito para sempre:**
-- Uso pessoal
-- Projetos open source
-- Aprendizado, experimentação e contribuição
-
-**Requer licença comercial:**
-- Uso em produtos ou serviços que geram receita
-- Integração em stacks corporativos
-- Redistribuição como parte de soluções pagas
-
-Este modelo não é uma barreira. É o que torna possível continuar construindo.
-
-Em 1º de março de 2036, todo o código se torna Apache 2.0 — aberto, irrestrito, permanente.
+B.E.N. é distribuído sob a **Apache License 2.0**. O projeto pode ser usado, modificado e redistribuído para fins pessoais, open source, acadêmicos ou comerciais, desde que os termos da licença sejam respeitados.
 
 ---
 
@@ -75,7 +63,7 @@ Este projeto existe em parte por causa do que ele construiu. Nomear a ferramenta
 
 ## Contato
 
-Para licenças comerciais, parcerias ou conversas sobre o projeto:
+Para parcerias ou conversas sobre o projeto:
 
 **Pê Martins**- Criador e mantenedor de B.E.N. — A CFML-MCP-System
 - pemartins+bencfml@gmail.com

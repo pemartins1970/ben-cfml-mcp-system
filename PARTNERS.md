@@ -24,7 +24,7 @@ Empresas e profissionais que desenvolvem, mantêm ou modernizam sistemas CFML pa
 
 **O que a parceria pode significar**
 - Acesso antecipado a novas versões e funcionalidades
-- Licença comercial com condições especiais para revenda ou integração em serviços
+- Uso do projeto sob os termos da Apache License 2.0
 - Co-criação de cases públicos e documentação de uso real
 - Suporte técnico dedicado para projetos de clientes
 
@@ -41,7 +41,7 @@ Empresas e profissionais que desenvolvem, mantêm ou modernizam sistemas CFML pa
 Organizações — de médio a grande porte — que operam aplicações críticas em ColdFusion ou Lucee. Setores comuns: financeiro, saúde, governo, educação, e-commerce, logística.
 
 **O que a parceria pode significar**
-- Licença comercial com termos adaptados ao contexto corporativo
+- Uso do projeto sob os termos da Apache License 2.0
 - Integração assistida — suporte à adoção dentro do stack existente
 - Desenvolvimento de funcionalidades sob demanda alinhadas ao roadmap
 - Possibilidade de patrocínio de features específicas do roadmap
@@ -82,7 +82,7 @@ O mercado de linguagens estabelecidas e subestimadas — CFML, Delphi, COBOL, Pr
 Diferenciais do ponto de vista de investimento:
 - Nicho defensável com praticamente zero concorrência direta
 - Comunidade pequena mas leal, com baixo custo de aquisição
-- Modelo de receita claro — licença comercial sobre base open-source
+- Base open-source com Apache License 2.0 e potencial de monetização por serviços e plataformas
 - Fundador com audiência própria e credibilidade no ecossistema
 - Roadmap com visão de plataforma (v2.0: marketplace, cloud-hosted, SDK público)
 
@@ -101,7 +101,7 @@ Desenvolvedores — CFML ou não — que queiram contribuir com código, testes,
 **O que a parceria pode significar**
 - Crédito público como contribuidor no repositório e na documentação
 - Acesso antecipado a features em desenvolvimento
-- Para contribuições significativas: possibilidade de licença comercial gratuita
+- Para contribuições significativas: reconhecimento público e participação no roadmap
 
 **O que buscamos**
 - Pull requests com qualidade — código, testes, documentação
@@ -130,8 +130,8 @@ Para poupar o tempo de todos:
 
 - Parcerias de co-marketing sem substância técnica ou comercial real
 - Acordos de exclusividade que limitem o crescimento da comunidade
-- Integrações que conflitem com os termos da Business Source License 1.1
+- Integrações que conflitem com os termos da Apache License 2.0
 
 ---
 
-*Copyright © 2026 Pê Martins (pemartins+bencfml@gmail.com). Distribuído sob Business Source License 1.1.*
+*Copyright © 2026 Pê Martins (pemartins+bencfml@gmail.com). Distribuído sob Apache License 2.0.*

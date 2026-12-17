@@ -2,10 +2,12 @@
 ### *Bridge Engine for Native CFML*
 
 ![Version](https://img.shields.io/badge/version-1.0.0-00e676?style=flat-square)
-![License](https://img.shields.io/badge/license-BUSL--1.1-ffab00?style=flat-square)
+![License](https://img.shields.io/badge/license-Apache_2.0-blue?style=flat-square)
 ![Node](https://img.shields.io/badge/node-%3E%3D18.0.0-00e676?style=flat-square&logo=node.js&logoColor=white)
 ![CFML](https://img.shields.io/badge/CFML-Lucee%20%7C%20Adobe%20CF-e84c4c?style=flat-square)
 ![Status](https://img.shields.io/badge/status-active-00e676?style=flat-square)
+
+![B.E.N. architecture overview](./images/ben-mcp-ss.jpg)
 
 **ENGLISH**
 
@@ -45,12 +47,9 @@ Antes de configurar o MCP, valide se seu servidor CFML atende aos requisitos (co
 
 ## ⚖️ Licensing & Terms 
 
-This project is distributed under the **Business Source License 1.1 (BUSL 1.1)**.
+This project is distributed under the **Apache License 2.0**.
 
-B.E.N. is built with a "Contribution First" mindset. To ensure project sustainability:
-* **FREE USE:** Personal projects, Open Source contributions, and individual learning.
-* **COMMERCIAL USE:** If you are using B.E.N. for client-billable work, within a corporate environment, or if your employer derives direct value from its use, a **Commercial License** is required.
-* *Note: Commercial plans for teams (5+ seats) are under development. Contact us for early access.*
+You may use, modify, and distribute B.E.N. for personal, open-source, academic, and commercial purposes, subject to the terms in [`LICENSE`](./LICENSE).
 
 
 **README EM PORTUGUÊS**
@@ -99,21 +98,7 @@ Antes de configurar o MCP, verifique se o seu servidor CFML atende aos requisito
 ---
 
 ⚖️ **Licenciamento e Termos**
-Este projeto é distribuído sob a **Business Source License 1.1 (BUSL 1.1)**.
-
-B.E.N. foi construído com uma mentalidade de "Contribuição Primeiro". Para garantir a sustentabilidade do projeto e evitar a exploração comercial predatória:
-
-**USO GRATUITO:** 
-- Projetos pessoais,
-- Contribuições para Open Source,
-- Aprendizado individual.
-
-**USO COMERCIAL:** 
-Se você utiliza o B.E.N. para trabalhos faturados a clientes, em ambientes corporativos, ou se seu empregador obtém valor direto do uso da ferramenta, uma Licença Comercial é necessária.
-
-**Nota:** Planos comerciais para times estão em desenvolvimento. Entre em contato para acesso antecipado.
-
-Em **1º de março de 2036**, o código converte automaticamente para **Apache License 2.0**.
+Este projeto é distribuído sob a **Apache License 2.0**.
 
 Veja o arquivo [`LICENSE`](./LICENSE) para os termos completos.
 

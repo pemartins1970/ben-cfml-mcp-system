@@ -98,4 +98,4 @@ Desenvolvedores CFML que queiram colocar a mão na massa — código, testes, do
 
 ---
 
-*Copyright © 2026 Paulo Marcelo Andrade Soares Martins. Distribuído sob Business Source License 1.1.*
+*Copyright © 2026 Paulo Marcelo Andrade Soares Martins. Distribuído sob Apache License 2.0.*
